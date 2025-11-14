@@ -1,0 +1,112 @@
+{
+    "users" : [
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+        {
+            "name" : "karunakar",
+            "role" : "dev",
+            "isPresent" : false,
+            "address" : {
+                "state" : "Ap",
+                "country" : {
+                    "countryCode" : "IN",
+                    "countryName" : "India"
+                }
+            }
+        },
+    ]
+}
